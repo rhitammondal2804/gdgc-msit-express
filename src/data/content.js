@@ -77,9 +77,9 @@ export const photos = [];
 
 // Taken from public GDG event pages. Update with the current tenure's crew.
 export const crew = [
-  { name: 'Sayantika Dey', role: 'GDGoC Organizer', color: '#4285f4', ink: '#ffffff' },
-  { name: 'Soumyajit Paria', role: 'Web & App Lead', color: '#ea4335', ink: '#ffffff' },
-  { name: 'Saurabh Kumar', role: 'Cloud Lead', color: '#34a853', ink: '#ffffff' },
+  { name: 'Raunak, Anushka and Saikat', role: 'GDGoC Organizer', color: '#4285f4', ink: '#ffffff' },
+  { name: 'Souptika Manna', role: 'Web & App Lead', color: '#ea4335', ink: '#ffffff' },
+  { name: 'Supratik Saha', role: 'PR Lead', color: '#34a853', ink: '#ffffff' },
 ];
 
 export const faqs = [
