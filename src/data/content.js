@@ -73,7 +73,11 @@ export const events = [
 // Photos from GDGC MSIT's LinkedIn or Instagram. Put the files in public/photos/ and add
 // one entry per photo, e.g. { src: './photos/open-day-2025.jpg', caption: 'GDGC Open Day 2025' }.
 // The gallery section stays hidden while this list is empty.
-export const photos = [];
+export const photos = [{ src: './photos/etcsdp.jpg', caption: 'ETCSDP 2026' },
+  { src: './photos/lwc.jpg', caption: 'Learning with Communities 2026' },
+  { src: './photos/cloudverse.jpg', caption: 'CloudVerse 2026' },
+  { src: './photos/openday.jpg', caption: 'GDGC Open Day 2026' },
+  { src: './photos/clusterverse.jpg', caption: 'ClusterVerse 2026' },];
 
 // Taken from public GDG event pages. Update with the current tenure's crew.
 export const crew = [
